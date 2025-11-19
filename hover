@@ -1,0 +1,123 @@
+<div class="company-container">
+  <div class="company">
+    <img src="tulips.jpg" alt="Tulip 1">
+    <div class="overlay"></div>
+    <div class="overlay-text">View Image</div>
+  </div>
+  <div class="company">
+    <img src="tulips.jpg" alt="Tulip 2">
+    <div class="overlay"></div>
+    <div class="overlay-text">View Image</div>
+  </div>
+  <div class="company">
+    <img src="tulips.jpg" alt="Tulip 3">
+    <div class="overlay"></div>
+    <div class="overlay-text">View Image</div>
+  </div>
+</div>
+.company-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    margin-top: 30px;
+    padding: 26px 0px;
+}
+
+.company {
+    position: relative;
+    width: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.company img {
+    width: 300px;
+    height: auto;
+    display: block;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+.company:hover img {
+    transform: scale(1.05);
+}
+
+/* Background overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark overlay */
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    border-radius: 10px;
+    z-index: 2;
+}
+
+/* Text overlay */
+.overlay-text {
+    position: absolute;
+    width: 100%;
+    bottom: -50px;      /* start below view */
+    left: 0;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    opacity: 0;
+    transition: all 0.5s ease;
+    z-index: 3;
+}
+
+/* Hover states */
+.company:hover .overlay {
+    opacity: 1;
+}
+
+.company:hover .overlay-text {
+    bottom: 40%;   /* slide text up */
+    opacity: 1;
+}
+
+/* REMOVE this block to avoid conflict */
+/*
+.company::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 0, 0, 0.4);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 10px;
+    pointer-events: none;
+}
+
+.company:hover::after {
+    opacity: 1;
+}
+*/
+.card-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;  /* Allow wrapping on smaller screens */
+  padding: 20px;
+}
+
+.card {
+  width: 300px;
+  flex-shrink: 0;
+  margin-bottom: 20px; /* Ensures space between cards */
+}
+
+.card img {
+  width: 100%;
+  height: 300px; /* Adjusted height for consistent card size */
+  object-fit: cover;
+}

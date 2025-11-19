@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>project-B</title>
+	<link rel="stylesheet" type="text/css" href="cssstylesheetin.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet"/> 
+
+   <title>NOVA - Tech Gadgets</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+  .move-img{
+    background-color: #0f172a;
+    color: white;
+  }
+          /* Testimonial Section Styles */
+        .reviews-section {
+            padding: 4rem 1.5rem;
+            background-color: #f8fafc;
+            text-align: center;
+        }
+        
+        .reviews-section h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #1e293b;
+            font-family: 'Orbitron', sans-serif;
+        }
+        
+        .reviews-section > p {
+            font-size: 1.1rem;
+            color: #64748b;
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            line-height: 1.6;
+        }
+        
+        .reviews-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .review-card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+        }
+        
+        .star-rating {
+            color: #fbbf24;
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .review-card p {
+            color: #475569;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+        
+        .review-link {
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+            transition: color 0.3s ease;
+        }
+        
+        .review-link:hover {
+            color: #1d4ed8;
+        }
+        
+        .review-profile {
+            display: flex;
+            align-items: center;
+            margin-top: auto;
+        }
+        
+        .review-profile img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 1rem;
+        }
+        
+        .review-profile div {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        
+        .reviewer-name {
+            font-weight: 600;
+            color: #1e293b;
+        }
+        
+        .reviewer-role {
+            font-size: 0.9rem;
+            color: #64748b;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .reviews-section h2 {
+                font-size: 2rem;
+            }
+            
+            .reviews-list {
+                grid-template-columns: 1fr;
+            }
+              /* Sidebar */
+  /* Sidebar Wrapper (if you have multiple sidebars next to each other) */
+.sidebar {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  height: fit-content;
+  margin-bottom: 20px; /* <-- adds gap between the two sidebars */
+}
+
+.sidebar h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.sidebar label {
+  display: block;
+  margin: 8px 0;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Price slider */
+.sidebar input[type="range"] {
+  width: 100%;
+  margin-top: 10px;
+  cursor: pointer;
+  accent-color: #F7971E; /* Optional: orange accent */
+}
+
+        }
+   /* Footer Styles */
+        .footer-section {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            padding: 3rem 0 1rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+        }
+        
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .footer-brand .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #ffffff;
+            font-family: 'Orbitron', sans-serif;
+        }
+        
+        .footer-desc {
+            line-height: 1.6;
+            color: #94a3b8;
+            max-width: 300px;
+        }
+        
+        
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: #1e293b;
+            border-radius: 50%;
+            color: #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icons a:hover {
+            background-color: #3b82f6;
+            transform: translateY(-2px);
+        }
+        
+        .footer-menus {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        
+        .footer-menu h4 {
+            color: #ffffff;
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+        
+        .footer-menu a {
+            display: block;
+            color: #94a3b8;
+            text-decoration: none;
+            margin-bottom: 0.8rem;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-menu a:hover {
+            color: #3b82f6;
+        }
+        
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 0;
+            border-top: 1px solid #334155;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .footer-bottom span {
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+        
+        .footer-bottom a {
+            color: #94a3b8;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-bottom a:hover {
+            color: #3b82f6;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .footer-menus {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .footer-menus {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .footer-bottom a {
+                margin: 0 0.75rem;
+            }
+        }
+        #top{
+          text-align: center;
+        }
+         /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .nav-menu {
+               font-size: 10px;
+        width: 390px;
+        justify-content: center;
+        align-items: center;
+        height: 43px;
+            }
+            
+            @media (max-width: 768px) {
+              .nav-menu  .btn{
+                    width: 110px;
+            height: auto;
+            font-size: 7px;
+            display: flex;
+                }
+            }
+             @media (max-width: 768px) {
+                .banner h1{
+                    margin-top: -75px;
+                    font-size: 12px;
+                }
+
+                    }
+                      @media (max-width: 768px) {
+                .banner h3{
+                    margin-top: -75px;
+                    font-size: 7px;
+                }
+
+                    }
+                    @media (max-width: 768px) {
+                        .cover button{
+                            font-size: 7px;
+                        }
+                        }
+
+                       @media (max-width: 768px) {
+                        .cover {
+                         margin-top: 0;
+                          height: 50px;
+                       }
+
+                    }
+
+</style>
+
+</head>
+<body>
+
+  <!-- Header Section -->
+<header>
+   
+  <div class="container d-flex align-items-center justify-content-between flex-wrap">
+    
+    <!-- Left: Logo -->
+    <div class="logo d-flex align-items-center">
+      <img src="nova.png" alt="Logo">
+      <span></span>
+    </div>
+
+    <!-- Center: Search bar -->
+    <form class="search-bar mx-auto my-2 my-md-0">
+      <div class="input-group">
+        <select class="form-select">
+
+          <option selected>All Categories</option>
+          <option>Smartphones</option>
+          <option>Laptops</option>
+          <option>Headphones</option>
+        </select>
+        <input type="text" class="form-control  animated-placeholder" placeholder="What are you looking for?">
+        <button type="submit"><i class="ri-search-line"></i></button>
+      </div>
+    </form>
+
+
+
+    <!-- Right: Icons -->
+    
+      <!-- Right: icons including cart-icon used by JS -->
+      <div class="header-icons d-flex align-items-center">
+        <a id="shoping" href="cart.html" class="cart-icon" title="View Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge" id="cartCount">0</span>
+        </a>
+        <a href="#" class="btn btn-sm btn-light ms-2"><i class="ri-heart-2-line"></i></a>
+        <a href="#" class="btn btn-sm btn-light ms-2"><i class="ri-phone-line"></i></a>
+      </div>
+    </div>
+</header>
+
+<script>function goToCart() {
+    window.location.href = "add to cart.html"; // your cart page file
+}</script>
+
+
+<!-- Navigation Bar -->
+<nav>
+  <div class="container d-flex justify-content-center">
+    <div class="nav-menu">
+      <a href="index1.html">Home</a>
+      <a href="smartwatches.html">Shop</a>
+       <a href="scroll.html">New Arrival</a>
+      <a href="salespage.html">Sale</a>
+
+      <div class="dropdown">
+        <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown">Blogs</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="blog1.html">Blog 1</a></li>
+          <li><a class="dropdown-item" href="#">Blog 2</a></li>
+        </ul>
+      </div>
+
+      <div class="dropdown">
+        <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="about-contact.html">About</a></li>
+          <li><a class="dropdown-item" href="https://example.com">Contact</a></li>
+        </ul>
+      </div>
+
+      <a href="buynow.html" class="btn">Buy Now</a>
+    </div>
+  </div>
+</nav>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+  <!-- Banner -->
+  <section class="banner">
+    <img src="topbanner.png" alt="Banner">
+    <h1>THINK SMART <span>LIVE SMART</span></h1>
+    <h3>From Home To Office, Explore Gadgets That Simplify Your Life.</h3>
+    <div class="explore">
+
+  </section>
+
+
+  <!-- Cards -->
+   <div class="container">
+        <div class="item" onclick="window.location.href='products/watch.html'">
+            <h3>Smart Watch</h3>
+            <div class="image-container">
+                <img src="3rdbanner.png" alt="Smart Watch">
+                <div class="shadow"></div>
+            </div>
+            <div class="details">
+                <div class="price">$249.99</div>
+                <div class="description">Advanced fitness tracking, heart rate monitoring, and smartphone connectivity.</div>
+                <a href="smartwatches.html" class="btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="item" onclick="window.location.href='products/headphone.html'">
+            <h3>Wireless Headphones</h3>
+            <div class="image-container">
+                <img src="banner-headphone.jpg" alt="Wireless Headphones">
+                <div class="shadow"></div>
+            </div>
+            <div class="details">
+                <div class="price">$179.99</div>
+                <div class="description">Premium sound quality with noise cancellation and 30-hour battery life.</div>
+                <a href="headset.html" class="btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="item" onclick="window.location.href='products/speaker.html'">
+            <h3>Bluetooth Speaker</h3>
+            <div class="image-container">
+                <img src="banner-speaker.jpg" alt="Bluetooth Speaker">
+                <div class="shadow"></div>
+            </div>
+            <div class="details">
+                <div class="price">$129.99</div>
+                <div class="description">360-degree sound, waterproof design, and 12-hour playback time.</div>
+                <a href="products/speaker.html" class="btn">View Details</a>
+            </div>
+        </div>
+
+        
+    
+    <script>
+        // Make entire card clickable
+        document.querySelectorAll('.item').forEach(item => {
+            item.addEventListener('click', function(e) {
+                // Don't trigger if the click was on the button itself
+                if (e.target.classList.contains('btn')) return;
+                
+                // Get the link from the button inside the card
+                const link = this.querySelector('.btn').getAttribute('href');
+                if (link) {
+                    window.location.href = link;
+                }
+            });
+        });
+    </script>
+ 
+
+  
+
+
+
+ <div class="container">
+  <div id="box"  class="Card">
+    <img src="addwatch.jpg" alt="Watch add">
+    <button class="btn">overview</button>
+    <h3><b>The Nova</b> Watch combines elegant design with advanced craftsmanship for a truly timeless look. Built with precision engineering, it delivers reliable performance and lasting durability. Whether for daily wear or special occasions, Nova keeps you stylish and on time. Experience the perfect fusion of innovation and sophistication with Nova.</h3>
+  </div>
+
+   <div id="box" class="Card">
+    <img src="addheadphone.jpg" alt="headphoneadd">
+    <button class="btn">overview</button>
+    <h3><b>Nova</b> headphones deliver a powerful blend of premium sound quality and modern design. Engineered for comfort and clarity, they let you experience every beat with rich, immersive audio. With advanced noise isolation and long-lasting performance, they’re perfect for music lovers and professionals alike. Discover the true sound of innovation with Nova.</h3>
+  </div>
+
+   <div id="box"  class="Card">
+    <img src="addspekar.png" alt="spekar add">
+    <button class="btn">overview</button>
+    <h3><b>The Nova</b> Bluetooth Speaker delivers bold, crystal-clear sound wherever you go. Designed with style and power in mind, it offers deep bass, crisp highs, and seamless wireless connectivity. With a long-lasting battery and durable build, it’s perfect for both indoor vibes and outdoor adventures. Turn every moment into a celebration of sound with Nova.</h3>
+  </div>
+   
+ </div>
+
+   <div class="watch-awernece"></div>
+
+  <div class="choose">
+
+  <h1 class="orbitron-text">Top Sales</h1>
+
+  <!-- TAB BUTTONS -->
+  <div class="cover">
+    <button class="active-btn" data-target="click1">Bestseller <i class="fa-solid fa-tag"></i></button>
+    <button data-target="click2">Premium <i class="fa-solid fa-gem"></i></button>
+    <button data-target="click3">Trending <i class="fa-solid fa-chart-line"></i></button>
+    <button data-target="click4">Deal Offer <i class="fa-solid fa-gift"></i></button>
+  </div>
+
+  <!-- TAB 1 -->
+  <div id="click1" class="ie active">
+    
+    <div class="card-sale">
+      <img src="1a.jpg">
+      <h3>Smart Watch A1</h3>
+      <div class="price">$120</div>
+    <button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button>
+</button>
+</button>
+
+    </div>
+
+    <div class="card-sale" >
+      <img src="61-ZYvldY L._SL1500_.jpg">
+      <h3>Headphones </h3>
+      <div class="price">$65</div>
+       <button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button>
+    </div>
+
+    <div class="card-sale">
+      <img src="banner-watch.png">
+      <h3>Digital Watch</h3>
+      <div class="price">$150</div>
+      <button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button>
+    </div>
+
+    <div class="card-sale">
+      <img src="projector.png">
+      <h3>Mini Projector</h3>
+      <div class="price">$210</div>
+       <button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button>
+    </div>
+
+       <div class="card-sale">
+      <img src="nothing.png">
+      <h3>Nothing</h3>
+      <div class="price">$210</div>
+       <button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button>
+
+  </div>
+
+  <!-- TAB 2 -->
+  <div id="click2" class="ie">
+
+    <div class="card-sale">
+      <img src="topsale1.png">
+      <h3>Luxury Watch</h3>
+      <div class="price">$420</div>
+     <button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button>
+    </div>
+
+    <div class="card-sale">
+      <img src="i.png">
+      <h3>Premium Headset</h3>
+      <div class="price">$299</div>
+      <button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button>
+    </div>
+
+    <div class="card-sale">
+      <img src="casio-vintage-a168wem-2ef-watch.png">
+      <h3>Casio Premium</h3>
+      <div class="price">$180</div>
+     <button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button>
+    </div>
+
+    <div class="card-sale">
+      <img src="ring.png">
+      <h3>smart Ring</h3>
+      <div class="price">$1200</div>
+       <button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button>
+    </div>
+
+    <div class="card-sale">
+      <img src="glass.png">
+      <h3>Meta Glass</h3>
+      <div class="price">$1200</div>
+      <button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button>
+
+    </div>
+
+  </div>
+
+  <!-- TAB 3 -->
+  <div id="click3" class="ie">
+    <div class="card-sale"><img src="1a.jpg"><h3>Trending Watch</h3><div class="price">$90</div> <button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button></div>
+
+    <div class="card-sale"><img src="1a.jpg"><h3>Smart Band</h3><div class="price">$40</div> <button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button></div>
+
+    <div class="card-sale"><img src="1a.jpg"><h3>Earbuds</h3><div class="price">$55</div><button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button></div>
+
+    <div class="card-sale"><img src="1a.jpg"><h3>Gaming Mouse</h3><div class="price">$35</div><button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button></div>
+
+    <div class="card-sale"><img src="1a.jpg"><h3>Gaming Mouse</h3><div class="price">$35</div><button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button></div>
+
+  </div>
+
+  <!-- TAB 4 -->
+  <div id="click4" class="ie">
+    <div class="card-sale"><img src="1a.jpg"><h3>Deal Watch</h3><div class="price">$70</div><button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button></div>
+
+    <div class="card-sale"><img src="1a.jpg"><h3>Mouse</h3><div class="price">$15</div><button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button></div>
+
+    <div class="card-sale"><img src="1a.jpg"><h3>Earphones</h3><div class="price">$10</div><button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button></div>
+
+    <div class="card-sale"><img src="1a.jpg"><h3>Keyboard</h3><div class="price">$30</div><button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button></div>
+
+    <div class="card-sale"><img src="1a.jpg"><h3>Gaming Mouse</h3><div class="price">$35</div><button id="toop" class="btn btn-dark addcart">Add to Cart</button>
+       <button class="btn btn-primary show-detail" data-bs-toggle="modal" data-bs-target="#productModal">Show Detail</button></div>
+  </div>
+
+</div>
+
+
+<!-- PRODUCT DETAIL MODAL -->
+<div class="modal fade" id="productModal">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h4 class="modal-title" id="modalName">Product Name</h4>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        
+        <div class="row">
+
+          <!-- IMAGE -->
+          <div class="col-md-5 text-center">
+            <img id="modalImage" class="modal-img" src="">
+            <span class="rating">4.5 ★</span>
+          </div>
+
+          <!-- DETAILS -->
+          <div class="col-md-7">
+
+            <h3 class="fw-bold offer" id="modalPrice"></h3>
+            <p class="text-muted">Inclusive of all taxes</p>
+
+            <p><b>EMI available</b> starting from $10/month</p>
+
+            <h5 class="mt-3">About this item</h5>
+            <ul class="features" id="modalFeatures"></ul>
+
+            <div class="mt-4">
+              <button class="btn btn-warning btn-lg fw-bold w-100 mb-2">Add to Cart</button>
+              <button class="btn btn-danger btn-lg fw-bold w-100">Buy Now</button>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+<!-- ADD TO CART MODAL -->
+<div class="modal fade" id="cartModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Product Added to Cart</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+        <img id="modalImg" src="" width="120" class="mb-3">
+        <h4 id="modalName"></h4>
+        <p class="text-success fw-bold">Price: $<span id="modalPrice"></span></p>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button class="btn btn-primary">Go to Cart</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+<script>
+const buttons = document.querySelectorAll('.cover button');
+const sections = document.querySelectorAll('.ie');
+
+buttons.forEach(btn => {
+  btn.addEventListener('click', () => {
+
+    // highlight active button
+    buttons.forEach(b => b.classList.remove('active-btn'));
+    btn.classList.add('active-btn');
+
+    // show correct section
+    const targetId = btn.getAttribute('data-target');
+    sections.forEach(sec => {
+      sec.classList.toggle('active', sec.id === targetId);
+    });
+  });
+});
+</script>
+
+ <!-- Bootstrap Carousel Banner -->
+    <div class="container">
+        <div id="techCarousel" class="carousel slide tech-carousel" data-bs-ride="carousel">
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#techCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#techCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#techCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#techCarousel" data-bs-slide-to="3"></button>
+            </div>
+            
+            <!-- Carousel Items -->
+
+            <h1 id="top">NOVA techgadgets</h1>
+            <div class="carousel-inner">
+              
+                <!-- Slide 1 - Smart Watch -->
+                <div class="carousel-item active">
+                    <img src="fade-right.png" class="d-block w-100" alt="NOVA Smart Watch">
+                    <div class="carousel-caption">
+                        <span class="tech-badge">NEW ARRIVAL</span>
+                        <h3>NOVA Smart Watch Pro</h3>
+                        <p>Track your fitness, monitor your health, and stay connected with the all-new NOVA Smart Watch Pro. Featuring advanced heart rate monitoring and 7-day battery life.</p>
+                        <div class="price-tag">$249.99 <span class="discount">$299.99</span></div>
+                        <a href="#" class="btn btn-primary">Shop Now</a>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 - Wireless Headphones -->
+                <div class="carousel-item">
+                    <img src="image-44.jpg" class="d-block w-100" alt="NOVA Wireless Headphones">
+                    <div class="carousel-caption">
+                        <span class="tech-badge">BESTSELLER</span>
+                        <h3>NOVA Wireless Headphones</h3>
+                        <p>Immerse yourself in crystal-clear audio with active noise cancellation. Up to 30 hours of battery life with quick charge technology.</p>
+                        <div class="price-tag">$179.99 <span class="discount">$219.99</span></div>
+                        <a href="#" class="btn btn-primary">Shop Now</a>
+                    </div>
+                </div>
+                
+                <!-- Slide 3 - Smart Speaker -->
+                <div class="carousel-item">
+                    <img src="jbl.jpg" class="d-block w-100" alt="NOVA Smart Speaker">
+                    <div class="carousel-caption">
+                        <span class="tech-badge">LIMITED OFFER</span>
+                        <h3>NOVA Smart Speaker</h3>
+                        <p>Voice-controlled smart speaker with premium sound quality. Connect to your smart home devices and enjoy 360° immersive audio experience.</p>
+                        <div class="price-tag">$129.99 <span class="discount">$159.99</span></div>
+                        <a href="#" class="btn btn-primary">Shop Now</a>
+                    </div>
+                </div>
+                
+                <!-- Slide 4 - Gaming Console -->
+                <div class="carousel-item">
+                    <img src="remort.jpg" class="d-block w-100" alt="NOVA Gaming Console">
+                    <div class="carousel-caption">
+                        <span class="tech-badge">GAMING EDITION</span>
+                        <h3>NOVA Gaming Console</h3>
+                        <p>Next-gen gaming experience with 4K resolution, 120fps support, and lightning-fast load times. Includes 3 months of NOVA Game Pass.</p>
+                        <div class="price-tag">$499.99</div>
+                        <a href="#" class="btn btn-primary">Pre-order Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#techCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#techCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Optional: Auto-advance carousel every 5 seconds
+        document.addEventListener('DOMContentLoaded', function() {
+            var myCarousel = document.getElementById('techCarousel');
+            var carousel = new bootstrap.Carousel(myCarousel, {
+                interval: 5000,
+                wrap: true
+            });
+        });
+    </script>
+
+
+ 
+
+
+   <!-- Fixed Testimonial Section -->
+    <section class="reviews-section">
+        <h2>What Our Happy Users Say!</h2>
+        <p>Smarter, faster, and way more fun: here's what makes NOVA your ultimate tech companion.</p>
+        <div class="reviews-list">
+            <div class="review-card">
+                <div class="star-rating">★★★★★</div>
+                <p>
+                    As a designer, visual matters most. NOVA's smart watch saved me hours by tracking my activities with precision. The sleek design and intuitive interface are pure gold. This gadget belongs in every tech enthusiast's collection.
+                </p>
+                <div class="review-profile">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emma Watson" />
+                    <div>
+                        <span class="reviewer-name">Emma Watson</span>
+                        <span class="reviewer-role">UX/UI Designer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="star-rating">★★★★★</div>
+                <p>
+                    I'm not a tech expert, but I care about quality. NOVA's headphones let me enjoy crystal-clear audio without complicated setup. It's like having a personal sound engineer on standby 24/7!
+                </p>
+                <div class="review-profile">
+                    <img src="https://randomuser.me/api/portraits/men/33.jpg" alt="Andrew Garfield" />
+                    <div>
+                        <span class="reviewer-name">Andrew Garfield</span>
+                        <span class="reviewer-role">Full Stack Developer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="star-rating">★★★★★</div>
+                <p>
+                    Consistent performance is everything in my work. NOVA's smart speaker helped me stay productive with seamless connectivity and excellent sound quality. It's reliable, flexible, and super smart!
+                </p>
+                <a href="#" class="review-link">Read full review →</a>
+                <div class="review-profile">
+                    <img src="https://randomuser.me/api/portraits/women/66.jpg" alt="Sydney Sweeney" />
+                    <div>
+                        <span class="reviewer-name">Sydney Sweeney</span>
+                        <span class="reviewer-role">Marketing Expert</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+ 
+
+
+
+  
+
+
+   <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span>⚡</span> NOVA
+                </div>
+                <p class="footer-desc">
+                    NOVA provides cutting-edge tech gadgets that simplify your life. From smart home devices to wearable tech, we bring innovation to your fingertips.
+                </p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-menus">
+                <div class="footer-menu">
+                    <h4>Product</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Integrations</a>
+                    <a href="#">Changelog</a>
+                </div>
+                <div class="footer-menu">
+                    <h4>Resources</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">Tutorials</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Support</a>
+                </div>
+                <div class="footer-menu">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Career</a>
+                    <a href="#">Contact</a>
+                    <a href="#">Partners</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2025 NOVA. All rights reserved.</span>
+            <div>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Settings</a>
+            </div>
+        </div>
+    </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000, // animation duration
+      once: true      // only animate once
+    });
+  </script>
+
+  <script>
+const slides = document.querySelectorAll(".slide");
+const next = document.querySelector(".next");
+const prev = document.querySelector(".prev");
+let index = 0;
+
+function showSlide(i) {
+  slides.forEach(slide => slide.classList.remove("active"));
+  slides[i].classList.add("active");
+}
+
+next.addEventListener("click", () => {
+  index = (index + 1) % slides.length;
+  showSlide(index);
+});
+
+prev.addEventListener("click", () => {
+  index = (index - 1 + slides.length) % slides.length;
+  showSlide(index);
+});
+</script>
+
+
+
+</script>
+<!-- SCRIPT TO OPEN MODAL -->
+<script>
+document.querySelectorAll(".show-detail").forEach(btn => {
+  btn.addEventListener("click", function () {
+
+    let card = this.closest(".item");
+
+    let img = card.querySelector("img").src;
+    let name = card.querySelector("h2").innerText;
+    let price = card.querySelector(".price").innerText;
+    let features = card.dataset.features.split(",");
+
+    document.getElementById("modalImage").src = img;
+    document.getElementById("modalName").innerText = name;
+    document.getElementById("modalPrice").innerText = "Price: " + price;
+
+    let featureList = "";
+    features.forEach(f => {
+      featureList += `<li>${f}</li>`;
+    });
+    document.getElementById("modalFeatures").innerHTML = featureList;
+
+    let modal = new bootstrap.Modal(document.getElementById("productModal"));
+    modal.show();
+  });
+});
+</script>
+
+<!--cart sector-->
+<script>
+  // ------------- Utility: format price number -------------
+  function parsePrice(priceText) {
+    // priceText like "$180" or "180"
+    return Number(String(priceText).replace(/[^0-9.]/g, '')) || 0;
+  }
+
+  // ------------- Cart management (localStorage) -------------
+  const CART_KEY = 'cart';
+
+  function getCart() {
+    try {
+      return JSON.parse(localStorage.getItem(CART_KEY)) || [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function setCart(items) {
+    localStorage.setItem(CART_KEY, JSON.stringify(items || []));
+    updateCartCount();
+  }
+
+  function addToCartObject(product) {
+    const cart = getCart();
+    cart.push(product);
+    setCart(cart);
+  }
+
+  // ------------- UI updates -------------
+  function updateCartCount() {
+    const countEl = document.getElementById('cartCount');
+    const cart = getCart();
+    countEl.innerText = cart.length;
+  }
+
+  function showNotification(text = 'Product added to cart!', duration = 1800) {
+    const el = document.getElementById('cartNotification');
+    const textEl = document.getElementById('notificationText');
+    textEl.innerText = text;
+    el.style.display = 'flex';
+    el.style.opacity = '1';
+    clearTimeout(el._hideTimeout);
+    el._hideTimeout = setTimeout(() => {
+      el.style.opacity = '0';
+      // nicely hide after transition
+      setTimeout(()=> el.style.display = 'none', 300);
+    }, duration);
+  }
+
+  // ------------- Fly to cart animation -------------
+  function flyToCart(imgElement) {
+    const cartIcon = document.querySelector('.cart-icon');
+    if (!imgElement || !cartIcon) return Promise.resolve();
+
+    const imgRect = imgElement.getBoundingClientRect();
+    const cartRect = cartIcon.getBoundingClientRect();
+
+    // clone image
+    const flyingImg = imgElement.cloneNode(true);
+    flyingImg.classList.add('fly-img');
+    // initial position (accounting for scroll)
+    flyingImg.style.left = (imgRect.left + window.scrollX) + 'px';
+    flyingImg.style.top = (imgRect.top + window.scrollY) + 'px';
+    flyingImg.style.width = imgRect.width + 'px';
+    flyingImg.style.height = imgRect.height + 'px';
+    flyingImg.style.opacity = '1';
+
+    document.body.appendChild(flyingImg);
+
+    // force reflow so transition animates
+    flyingImg.getBoundingClientRect();
+
+    // target coordinates (center of cart icon)
+    const targetX = cartRect.left + (cartRect.width / 2) - 12 + window.scrollX;
+    const targetY = cartRect.top + (cartRect.height / 2) - 12 + window.scrollY;
+
+    return new Promise(resolve => {
+      // animate translate+scale
+      flyingImg.style.left = (targetX) + 'px';
+      flyingImg.style.top = (targetY) + 'px';
+      flyingImg.style.width = '20px';
+      flyingImg.style.height = '20px';
+      flyingImg.style.opacity = '0.25';
+      flyingImg.style.transform = 'translate(-50%, -50%)';
+
+      // remove after transition
+      setTimeout(() => {
+        flyingImg.remove();
+        resolve();
+      }, 900);
+    });
+  }
+
+  // ------------- Button handling -------------
+  function onAddCartClick(button) {
+    const card = button.closest('.item');
+    if (!card) return;
+
+    const product = {
+      name: (card.querySelector('h2') && card.querySelector('h2').innerText) || 'Product',
+      price: parsePrice((card.querySelector('.price') && card.querySelector('.price').innerText) || '0'),
+      image: (card.querySelector('img') && card.querySelector('img').src) || '',
+      features: card.dataset.features || ''
+    };
+
+    // Persist
+    addToCartObject(product);
+
+    // animate flying image (optional)
+    flyToCart(card.querySelector('img')).then(() => {
+      // After animation: show success notification and (optionally) visual feedback
+      showNotification(`${product.name} added to cart!`);
+
+      // If you want to redirect to cart after animation, uncomment:
+      // window.location.href = 'cart.html';
+    });
+  }
+
+  // ------------- wire up event listeners -------------
+  document.addEventListener('DOMContentLoaded', function() {
+    // update cart count from existing storage
+    updateCartCount();
+
+    // attach click listeners on existing .addcart buttons
+    document.querySelectorAll('.addcart').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        onAddCartClick(btn);
+      });
+    });
+
+    // In case products are dynamically added later, we add delegated listener
+    document.body.addEventListener('click', function(e) {
+      const el = e.target;
+      if (el.closest && el.closest('.addcart')) {
+        e.preventDefault();
+        onAddCartClick(el.closest('.addcart'));
+      }
+    });
+  });
+  </script>
+
+</body>
+</html>
+
